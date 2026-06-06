@@ -128,7 +128,13 @@ Space Saved       : 35.9%
 
 | Frequency Table | Huffman Codes | Compression Report |
 |---|---|---|
-| ![freq](images/frequency_table.png) | ![codes](images/huffman_codes.png) | ![report](images/compression_report.png) |
+| ![freq](images/1.png) | ![codes](images/2.png) | ![report](images/3.png) |
+| ![freq](images/4.png) | ![codes](images/5.png) | ![report](images/6.png) |
+
+---
+
+## Drive Demo Video
+link : https://drive.google.com/file/d/1wBwApSBqebYufFGKXFISdmnsJDdUcE_-/view?usp=sharing
 
 ---
 
