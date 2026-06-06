@@ -1,0 +1,2 @@
+Content of input_files/sample.txt:
+"aabbbccddddeeeeeffffff"
